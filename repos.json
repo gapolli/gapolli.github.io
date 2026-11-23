@@ -30,7 +30,7 @@
     "public_repos": 32,
     "public_gists": 0,
     "followers": 296,
-    "following": 846,
+    "following": 848,
     "created_at": "2015-07-09T23:33:51Z",
     "updated_at": "2026-11-21T12:35:43Z"
   },
@@ -230,7 +230,7 @@
       "deployments_url": "https://api.github.com/repos/gapolli/gapolli.github.io/deployments",
       "created_at": "2026-07-14T02:46:56Z",
       "updated_at": "2026-11-12T06:27:28Z",
-      "pushed_at": "2026-11-21T05:16:51Z",
+      "pushed_at": "2026-11-22T04:43:07Z",
       "git_url": "git://github.com/gapolli/gapolli.github.io.git",
       "ssh_url": "git@github.com:gapolli/gapolli.github.io.git",
       "clone_url": "https://github.com/gapolli/gapolli.github.io.git",
@@ -3897,47 +3897,47 @@
       "track": [
         {
           "artist": {
-            "mbid": "37a61154-d92c-4f2b-bc13-0799834a218c",
-            "#text": "Deaf Dance"
+            "mbid": "652cc23f-faf4-4d98-8109-5ad61fb2d92c",
+            "#text": "Terror Forms"
           },
           "streamable": "0",
           "image": [
             {
               "size": "small",
-              "#text": "https://lastfm-img.freetls.fastly.net/i/u/34s/e27adcc5363c86ee4feceb11e59373ec.jpg"
+              "#text": "https://lastfm-img.freetls.fastly.net/i/u/34s/d4a95f71c015b7868d698228329ed5f9.png"
             },
             {
               "size": "medium",
-              "#text": "https://lastfm-img.freetls.fastly.net/i/u/64s/e27adcc5363c86ee4feceb11e59373ec.jpg"
+              "#text": "https://lastfm-img.freetls.fastly.net/i/u/64s/d4a95f71c015b7868d698228329ed5f9.png"
             },
             {
               "size": "large",
-              "#text": "https://lastfm-img.freetls.fastly.net/i/u/174s/e27adcc5363c86ee4feceb11e59373ec.jpg"
+              "#text": "https://lastfm-img.freetls.fastly.net/i/u/174s/d4a95f71c015b7868d698228329ed5f9.png"
             },
             {
               "size": "extralarge",
-              "#text": "https://lastfm-img.freetls.fastly.net/i/u/300x300/e27adcc5363c86ee4feceb11e59373ec.jpg"
+              "#text": "https://lastfm-img.freetls.fastly.net/i/u/300x300/d4a95f71c015b7868d698228329ed5f9.png"
             }
           ],
           "mbid": "",
           "album": {
             "mbid": "",
-            "#text": "fraudcast"
+            "#text": "EP"
           },
-          "name": "The Garbage Humans",
-          "url": "https://www.last.fm/music/Deaf+Dance/_/The+Garbage+Humans",
+          "name": "Solar Warden",
+          "url": "https://www.last.fm/music/Terror+Forms/_/Solar+Warden",
           "date": {
-            "uts": "1795298832",
-            "#text": "21 Nov 2026, 22:07"
+            "uts": "1795379231",
+            "#text": "22 Nov 2026, 20:27"
           }
         }
       ],
       "@attr": {
         "user": "gapolli",
-        "totalPages": "139344",
+        "totalPages": "139474",
         "page": "1",
         "perPage": "1",
-        "total": "139344"
+        "total": "139474"
       }
     }
   }

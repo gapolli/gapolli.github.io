@@ -30,7 +30,7 @@
     "public_repos": 32,
     "public_gists": 0,
     "followers": 296,
-    "following": 848,
+    "following": 847,
     "created_at": "2015-07-09T23:33:51Z",
     "updated_at": "2026-11-21T12:35:43Z"
   },
@@ -230,13 +230,13 @@
       "deployments_url": "https://api.github.com/repos/gapolli/gapolli.github.io/deployments",
       "created_at": "2026-07-14T02:46:56Z",
       "updated_at": "2026-11-12T06:27:28Z",
-      "pushed_at": "2026-11-22T04:43:07Z",
+      "pushed_at": "2026-11-23T05:20:56Z",
       "git_url": "git://github.com/gapolli/gapolli.github.io.git",
       "ssh_url": "git@github.com:gapolli/gapolli.github.io.git",
       "clone_url": "https://github.com/gapolli/gapolli.github.io.git",
       "svn_url": "https://github.com/gapolli/gapolli.github.io",
       "homepage": null,
-      "size": 1121,
+      "size": 1142,
       "stargazers_count": 0,
       "watchers_count": 0,
       "language": "JavaScript",
@@ -3897,47 +3897,47 @@
       "track": [
         {
           "artist": {
-            "mbid": "652cc23f-faf4-4d98-8109-5ad61fb2d92c",
-            "#text": "Terror Forms"
+            "mbid": "c9cf8176-ec67-46b2-b53f-e45dd6df0a5d",
+            "#text": "Skemer"
           },
           "streamable": "0",
           "image": [
             {
               "size": "small",
-              "#text": "https://lastfm-img.freetls.fastly.net/i/u/34s/d4a95f71c015b7868d698228329ed5f9.png"
+              "#text": "https://lastfm-img.freetls.fastly.net/i/u/34s/7026faa3fff36fcd8ca47087afc553dc.jpg"
             },
             {
               "size": "medium",
-              "#text": "https://lastfm-img.freetls.fastly.net/i/u/64s/d4a95f71c015b7868d698228329ed5f9.png"
+              "#text": "https://lastfm-img.freetls.fastly.net/i/u/64s/7026faa3fff36fcd8ca47087afc553dc.jpg"
             },
             {
               "size": "large",
-              "#text": "https://lastfm-img.freetls.fastly.net/i/u/174s/d4a95f71c015b7868d698228329ed5f9.png"
+              "#text": "https://lastfm-img.freetls.fastly.net/i/u/174s/7026faa3fff36fcd8ca47087afc553dc.jpg"
             },
             {
               "size": "extralarge",
-              "#text": "https://lastfm-img.freetls.fastly.net/i/u/300x300/d4a95f71c015b7868d698228329ed5f9.png"
+              "#text": "https://lastfm-img.freetls.fastly.net/i/u/300x300/7026faa3fff36fcd8ca47087afc553dc.jpg"
             }
           ],
-          "mbid": "",
+          "mbid": "be2e2981-54c3-4c30-828d-ba1c2ff74f2b",
           "album": {
-            "mbid": "",
-            "#text": "EP"
+            "mbid": "6a91d5d1-82de-4c73-947e-a0372565003c",
+            "#text": "Benevolence"
           },
-          "name": "Solar Warden",
-          "url": "https://www.last.fm/music/Terror+Forms/_/Solar+Warden",
+          "name": "Rhoeas",
+          "url": "https://www.last.fm/music/Skemer/_/Rhoeas",
           "date": {
-            "uts": "1795379231",
-            "#text": "22 Nov 2026, 20:27"
+            "uts": "1795450226",
+            "#text": "23 Nov 2026, 16:10"
           }
         }
       ],
       "@attr": {
         "user": "gapolli",
-        "totalPages": "139474",
+        "totalPages": "139544",
         "page": "1",
         "perPage": "1",
-        "total": "139474"
+        "total": "139544"
       }
     }
   }

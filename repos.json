@@ -30,7 +30,7 @@
     "public_repos": 32,
     "public_gists": 0,
     "followers": 301,
-    "following": 848,
+    "following": 847,
     "created_at": "2015-07-09T23:33:51Z",
     "updated_at": "2026-11-26T13:49:08Z"
   },
@@ -230,13 +230,13 @@
       "deployments_url": "https://api.github.com/repos/gapolli/gapolli.github.io/deployments",
       "created_at": "2026-07-14T02:46:56Z",
       "updated_at": "2026-11-12T06:27:28Z",
-      "pushed_at": "2026-11-26T06:29:57Z",
+      "pushed_at": "2026-11-27T06:20:19Z",
       "git_url": "git://github.com/gapolli/gapolli.github.io.git",
       "ssh_url": "git@github.com:gapolli/gapolli.github.io.git",
       "clone_url": "https://github.com/gapolli/gapolli.github.io.git",
       "svn_url": "https://github.com/gapolli/gapolli.github.io",
       "homepage": null,
-      "size": 1162,
+      "size": 1183,
       "stargazers_count": 0,
       "watchers_count": 0,
       "language": "JavaScript",
@@ -3897,47 +3897,47 @@
       "track": [
         {
           "artist": {
-            "mbid": "226ad427-bff6-4582-9593-46b6ec009a09",
-            "#text": "Black Nail Cabaret"
+            "mbid": "32e92235-e251-442b-b7e5-caea84e3b01d",
+            "#text": "Snowy Red"
           },
           "streamable": "0",
           "image": [
             {
               "size": "small",
-              "#text": "https://lastfm-img.freetls.fastly.net/i/u/34s/92e6289f42d4f5f6bc3738c412d4e4d0.jpg"
+              "#text": "https://lastfm-img.freetls.fastly.net/i/u/34s/0d8e24a2642841c5a4d58ea3b8ab6064.png"
             },
             {
               "size": "medium",
-              "#text": "https://lastfm-img.freetls.fastly.net/i/u/64s/92e6289f42d4f5f6bc3738c412d4e4d0.jpg"
+              "#text": "https://lastfm-img.freetls.fastly.net/i/u/64s/0d8e24a2642841c5a4d58ea3b8ab6064.png"
             },
             {
               "size": "large",
-              "#text": "https://lastfm-img.freetls.fastly.net/i/u/174s/92e6289f42d4f5f6bc3738c412d4e4d0.jpg"
+              "#text": "https://lastfm-img.freetls.fastly.net/i/u/174s/0d8e24a2642841c5a4d58ea3b8ab6064.png"
             },
             {
               "size": "extralarge",
-              "#text": "https://lastfm-img.freetls.fastly.net/i/u/300x300/92e6289f42d4f5f6bc3738c412d4e4d0.jpg"
+              "#text": "https://lastfm-img.freetls.fastly.net/i/u/300x300/0d8e24a2642841c5a4d58ea3b8ab6064.png"
             }
           ],
-          "mbid": "1235bf15-3396-4b8e-a955-d04fff277b65",
+          "mbid": "63d7a734-473d-4b57-932b-898dda4cd8f7",
           "album": {
-            "mbid": "2d29d879-7f45-4e97-b860-acf2924958ee",
-            "#text": "Emerald City"
+            "mbid": "4f810333-2785-44c2-9d3c-21463684fb9c",
+            "#text": "The Right to Die"
           },
-          "name": "Let Me In",
-          "url": "https://www.last.fm/music/Black+Nail+Cabaret/_/Let+Me+In",
+          "name": "I'm hurt",
+          "url": "https://www.last.fm/music/Snowy+Red/_/I%27m+hurt",
           "date": {
-            "uts": "1795716297",
-            "#text": "26 Nov 2026, 18:04"
+            "uts": "1795795448",
+            "#text": "27 Nov 2026, 16:04"
           }
         }
       ],
       "@attr": {
         "user": "gapolli",
-        "totalPages": "139764",
+        "totalPages": "139856",
         "page": "1",
         "perPage": "1",
-        "total": "139764"
+        "total": "139856"
       }
     }
   }

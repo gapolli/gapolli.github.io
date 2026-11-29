@@ -29,7 +29,7 @@
     "twitter_username": null,
     "public_repos": 32,
     "public_gists": 0,
-    "followers": 301,
+    "followers": 300,
     "following": 847,
     "created_at": "2015-07-09T23:33:51Z",
     "updated_at": "2026-11-26T13:49:08Z"
@@ -230,7 +230,7 @@
       "deployments_url": "https://api.github.com/repos/gapolli/gapolli.github.io/deployments",
       "created_at": "2026-07-14T02:46:56Z",
       "updated_at": "2026-11-12T06:27:28Z",
-      "pushed_at": "2026-11-27T06:20:19Z",
+      "pushed_at": "2026-11-28T05:57:46Z",
       "git_url": "git://github.com/gapolli/gapolli.github.io.git",
       "ssh_url": "git@github.com:gapolli/gapolli.github.io.git",
       "clone_url": "https://github.com/gapolli/gapolli.github.io.git",
@@ -3897,47 +3897,47 @@
       "track": [
         {
           "artist": {
-            "mbid": "32e92235-e251-442b-b7e5-caea84e3b01d",
-            "#text": "Snowy Red"
+            "mbid": "1e9502e8-84d1-4b24-816f-cd589d8821eb",
+            "#text": "Memoria"
           },
           "streamable": "0",
           "image": [
             {
               "size": "small",
-              "#text": "https://lastfm-img.freetls.fastly.net/i/u/34s/0d8e24a2642841c5a4d58ea3b8ab6064.png"
+              "#text": "https://lastfm-img.freetls.fastly.net/i/u/34s/55b8a91d14e5df2709852dd9c704bdf5.jpg"
             },
             {
               "size": "medium",
-              "#text": "https://lastfm-img.freetls.fastly.net/i/u/64s/0d8e24a2642841c5a4d58ea3b8ab6064.png"
+              "#text": "https://lastfm-img.freetls.fastly.net/i/u/64s/55b8a91d14e5df2709852dd9c704bdf5.jpg"
             },
             {
               "size": "large",
-              "#text": "https://lastfm-img.freetls.fastly.net/i/u/174s/0d8e24a2642841c5a4d58ea3b8ab6064.png"
+              "#text": "https://lastfm-img.freetls.fastly.net/i/u/174s/55b8a91d14e5df2709852dd9c704bdf5.jpg"
             },
             {
               "size": "extralarge",
-              "#text": "https://lastfm-img.freetls.fastly.net/i/u/300x300/0d8e24a2642841c5a4d58ea3b8ab6064.png"
+              "#text": "https://lastfm-img.freetls.fastly.net/i/u/300x300/55b8a91d14e5df2709852dd9c704bdf5.jpg"
             }
           ],
-          "mbid": "63d7a734-473d-4b57-932b-898dda4cd8f7",
+          "mbid": "ee730145-9775-452f-a868-fc273b2d8d9e",
           "album": {
-            "mbid": "4f810333-2785-44c2-9d3c-21463684fb9c",
-            "#text": "The Right to Die"
+            "mbid": "939e11d1-4ab5-4129-b145-899b47cae255",
+            "#text": "Follow My Demon"
           },
-          "name": "I'm hurt",
-          "url": "https://www.last.fm/music/Snowy+Red/_/I%27m+hurt",
+          "name": "Follow My Demon",
+          "url": "https://www.last.fm/music/Memoria/_/Follow+My+Demon",
           "date": {
-            "uts": "1795795448",
-            "#text": "27 Nov 2026, 16:04"
+            "uts": "1795896028",
+            "#text": "28 Nov 2026, 20:00"
           }
         }
       ],
       "@attr": {
         "user": "gapolli",
-        "totalPages": "139856",
+        "totalPages": "139966",
         "page": "1",
         "perPage": "1",
-        "total": "139856"
+        "total": "139966"
       }
     }
   }
